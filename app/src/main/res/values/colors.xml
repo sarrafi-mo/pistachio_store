@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#008577</color>
+    <color name="colorPrimaryDark">#00574B</color>
+    <color name="colorAccent">#D81B60</color>
+
+
+    <color name="bg">#590F38</color>
+    <color name="bgdark">#350622</color>
+
+    <color name="pis1">#FFECB3</color>
+    <color name="pis2">#FFD863</color>
+    <color name="pis3">#FFDC00</color>
+    <color name="pis4">#FFC000</color>
+
+    <color name="pis5">#AED66E</color>
+    <color name="pis6">#90B24F</color>
+    <color name="pis7">#97CC52</color>
+    <color name="pis8">#60C344</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+</resources>

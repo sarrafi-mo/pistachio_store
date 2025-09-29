@@ -1,0 +1,29 @@
+apply plugin: 'com.android.application'
+
+android {
+    compileSdkVersion 31
+    useLibrary 'org.apache.http.legacy'
+    defaultConfig {
+        applicationId "com.mogmail.sarrafi.pistachiostore"
+        minSdk 21
+        targetSdk 30
+        versionCode 1
+        versionName "1.0"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+    buildTypes {
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+dependencies {
+    implementation fileTree(dir: 'libs', include: ['*.jar'])
+    implementation 'androidx.appcompat:appcompat:1.2.0'
+    implementation 'com.github.ybq:Android-SpinKit:1.4.0'
+    implementation 'com.muddzdev:styleabletoast:2.2.3'
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
+    implementation 'com.shawnlin:number-picker:2.4.9'
+}
